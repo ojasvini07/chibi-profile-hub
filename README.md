@@ -1,37 +1,34 @@
-Chibi Profile Hub
+# 🎨 Chibi Profile Hub
+A clean, interactive, and data-driven web application designed to showcase a curated collection of 50 chibi profile portraits with live search filtering, featured rankings, and instant save/download actions.
 
-A curated, data-driven desktop web gallery showcasing 50 chibi profile portraits with live search, tag filtering, featured spotlight rankings, and one-click save and download interactions.
+🔗 [Live Demo](https://ojasvini07.github.io/chibi-profile-hub/)
 
-✨ Features
+## ✨ Features
+- **Data-Driven Gallery:** Dynamically renders 50 chibi portrait cards from a structured `data.json` dataset.
+- **Top Featured Spotlight:** Highlights the top 3 ranked portraits (`#1`, `#2`, and `#3`) right at the top of the hub.
+- **Live Search & Tag Filtering:** Instant real-time filtering by portrait title, ID, or aesthetic tags with live match counts.
+- **Progressive Expansion:** Smooth pagination controls (`Show More Portraits` and `Show All 50`) without page reloads.
+- **Save & Download Actions:** Built-in card controls to bookmark favorite avatars and download portrait files directly.
 
-50 Curated Portraits: Dynamically rendered from a structured data.json dataset rather than hardcoded HTML cards.
+## 🏆 Top Featured Portraits
+- 🥇 **#1 Strawberry Scarf Chibi** (`CHIBI-01`) – Cozy winter aesthetic with strawberry-themed scarf details.
+- 🥈 **#2 Featured Pick** – Curated spotlight portrait from the 50-piece collection.
+- 🥉 **#3 Pixel Frog Study Room** (`CHIBI-47`) – Cozy green pixel-art study desk aesthetic.
 
-Top Featured Spotlight (#1–#3): Dedicated showcase section highlighting top-ranked portraits (CHIBI-01, CHIBI-06, and CHIBI-47).
+## 🛠️ Tech Stack
+- **HTML5** – Semantic page structure and accessible layout containers
+- **CSS3** – Custom red-and-white palette, cream display cards, and grid styling
+- **JavaScript (ES6+)** – Asynchronous JSON loading, DOM rendering, live search filtering, and download handling
+- **JSON** – Structured metadata modeling (`id`, `title`, `file`, `tags`, `rank`)
+- **GitHub Pages** – Live static site hosting and deployment
 
-Live Search & Tag Filtering: Instant filtering across portrait titles, IDs, and descriptive tags (e.g., pixel, bunny, glasses, cat, pink, aesthetic) with a real-time match counter and quick-filter pills.
-
-Progressive Gallery Pagination: Clean initial gallery view with Show More Portraits and Show All 50 controls for smooth browsing.
-
-Save & Download Actions: Interactive card controls allowing users to bookmark favorites and download portrait assets directly.
-
-Cohesive Visual Theme: Red-and-white Arirang-inspired palette paired with warm cream display cards.
-
-🛠️ Tech Stack & Skills Demonstrated
-
-HTML5: Semantic page structure and accessible layout containers.
-
-CSS3: Custom visual theming, responsive grid alignment, card styling, and interactive states.
-
-Vanilla JavaScript (ES6+): Asynchronous JSON fetching, dynamic DOM rendering, real-time search/tag filtering, pagination state management, and download/save event handling.
-
-JSON Data Modeling: Separation of data (data.json) from presentation logic for easy scalability and maintenance.
-
-📂 Project Structure
-
+## 📁 Project Structure
+```text
 chibi-profile-hub/
-├── index.html      # Main page skeleton, search controls, and mount containers
-├── style.css       # Visual styling, color palette, and card grid layout
-├── script.js       # Data fetching, DOM rendering, search/filter logic, and actions
-├── data.json       # Structured metadata for all 50 chibi portraits
-├── README.md       # Project documentation
-└── asset/          # Portrait image assets (chibi-01 through chibi-50)
+│
+├── index.html          # Main hub layout, featured spotlight, and gallery containers
+├── style.css           # Global stylesheet, theme variables, and card grid styling
+├── script.js           # JSON data loader, search filter, pagination, and save/download logic
+├── data.json           # Structured dataset mapping all 50 chibi portraits and metadata
+├── asset/              # High-resolution PNG/JPG chibi portrait assets (CHIBI-01 to CHIBI-50)
+└── README.md           # Project documentation
