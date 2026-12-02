@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chibi Profile Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <span class="arirang-emblem" aria-hidden="true">
+          <span class="circle red-circle"></span>
+          <span class="circle white-circle"></span>
+          <span class="circle red-circle"></span>
+        </span>
+        <div class="brand-text">
+          <p class="eyebrow">DESKTOP PROFILE COLLECTION</p>
+          <h1>Chibi Profile Hub</h1>
+        </div>
+      </div>
+      <p class="collection-status" id="collection-count">50 Curated Portraits</p>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <section class="search-section" aria-label="Search and filter chibi portraits">
+      <div class="search-bar-box">
+        <span class="search-icon" aria-hidden="true">&#128269;</span>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Search by vibe, outfit, color, or tag (e.g., bunny, glasses, pixel, pink)..."
+          autocomplete="off"
+        />
+        <button type="button" id="clear-search-btn" class="clear-btn" aria-label="Clear search">
+          Clear
+        </button>
+      </div>
+
+      <div class="tag-chips" id="tag-chips" role="group" aria-label="Quick aesthetic tags">
+        <button type="button" class="tag-chip is-active" data-tag="all">All</button>
+        <button type="button" class="tag-chip" data-tag="pink">Pink</button>
+        <button type="button" class="tag-chip" data-tag="pixel">Pixel</button>
+        <button type="button" class="tag-chip" data-tag="bunny">Bunny</button>
+        <button type="button" class="tag-chip" data-tag="glasses">Glasses</button>
+        <button type="button" class="tag-chip" data-tag="cat">Cat</button>
+        <button type="button" class="tag-chip" data-tag="aesthetic">Aesthetic</button>
+      </div>
+    </section>
+
+    <section class="featured-section" aria-label="Top ranked portraits">
+      <div class="section-heading-row">
+        <h2>Top Featured</h2>
+        <span class="section-note">Spotlight Picks</span>
+      </div>
+
+      <div class="featured-grid" id="featured-grid">
+        <article class="portrait-card is-featured" data-rank="1">
+          <span class="rank-badge rank-1" aria-label="Rank 1">#1</span>
+          <div class="card-image-frame">
+            <img src="asset/chibi-01-strawberry-scarf.png" alt="Chibi portrait in strawberry scarf" />
+          </div>
+          <div class="card-footer">
+            <div class="card-meta">
+              <span class="card-id">CHIBI-01</span>
+              <span class="card-title">Strawberry Scarf</span>
+            </div>
+            <div class="card-actions">
+              <button
+                type="button"
+                class="paw-action-btn"
+                data-action="favorite"
+                aria-label="Save with tulip mark"
+                title="Save favorite (Tulip)"
+              >
+                <span class="paw-symbol" aria-hidden="true">&#128062;</span>
+                <span class="hover-cue" aria-hidden="true">&#127799; Save</span>
+              </button>
+              <a
+                href="asset/chibi-01-strawberry-scarf.png"
+                download="chibi-01-strawberry-scarf.png"
+                class="paw-action-btn download-cue"
+                aria-label="Download portrait"
+                title="Download portrait"
+              >
+                <span class="paw-symbol" aria-hidden="true">&#128062;</span>
+                <span class="hover-cue" aria-hidden="true">&#11015; DL</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="portrait-card is-featured" data-rank="2">
+          <span class="rank-badge rank-2" aria-label="Rank 2">#2</span>
+          <div class="card-image-frame">
+            <img src="asset/chibi-06-pink-cardigan-bunny.png" alt="Chibi girl in pink cardigan with bunny" />
+          </div>
+          <div class="card-footer">
+            <div class="card-meta">
+              <span class="card-id">CHIBI-06</span>
+              <span class="card-title">Pink Cardigan &amp; Bunny</span>
+            </div>
+            <div class="card-actions">
+              <button
+                type="button"
+                class="paw-action-btn"
+                data-action="favorite"
+                aria-label="Save with tulip mark"
+                title="Save favorite (Tulip)"
+              >
+                <span class="paw-symbol" aria-hidden="true">&#128062;</span>
+                <span class="hover-cue" aria-hidden="true">&#127799; Save</span>
+              </button>
+              <a
+                href="asset/chibi-06-pink-cardigan-bunny.png"
+                download="chibi-06-pink-cardigan-bunny.png"
+                class="paw-action-btn download-cue"
+                aria-label="Download portrait"
+                title="Download portrait"
+              >
+                <span class="paw-symbol" aria-hidden="true">&#128062;</span>
+                <span class="hover-cue" aria-hidden="true">&#11015; DL</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="portrait-card is-featured" data-rank="3">
+          <span class="rank-badge rank-3" aria-label="Rank 3">#3</span>
+          <div class="card-image-frame">
+            <img src="asset/chibi-47-pixel-frog-study-room.png" alt="Pixel chibi girl in frog study room" />
+          </div>
+          <div class="card-footer">
+            <div class="card-meta">
+              <span class="card-id">CHIBI-47</span>
+              <span class="card-title">Pixel Frog Study Room</span>
+            </div>
+            <div class="card-actions">
+              <button
+                type="button"
+                class="paw-action-btn"
+                data-action="favorite"
+                aria-label="Save with tulip mark"
+                title="Save favorite (Tulip)"
+              >
+                <span class="paw-symbol" aria-hidden="true">&#128062;</span>
+                <span class="hover-cue" aria-hidden="true">&#127799; Save</span>
+              </button>
+              <a
+                href="asset/chibi-47-pixel-frog-study-room.png"
+                download="chibi-47-pixel-frog-study-room.png"
+                class="paw-action-btn download-cue"
+                aria-label="Download portrait"
+                title="Download portrait"
+              >
+                <span class="paw-symbol" aria-hidden="true">&#128062;</span>
+                <span class="hover-cue" aria-hidden="true">&#11015; DL</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-label="Portrait gallery">
+      <div class="section-heading-row">
+        <h2>Gallery</h2>
+        <span class="section-note" id="visible-status">Showing featured preview</span>
+      </div>
+
+      <div class="portrait-grid" id="portrait-grid"></div>
+
+      <div class="reveal-controls">
+        <button type="button" id="load-more-btn" class="primary-reveal-btn">
+          Show More Portraits
+        </button>
+        <button type="button" id="show-all-btn" class="secondary-reveal-btn">
+          Show All 50
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Chibi Profile Hub &bull; Red &amp; White Arirang Palette with Warm Cream Cards</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
