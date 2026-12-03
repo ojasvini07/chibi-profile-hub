@@ -32,3 +32,10 @@ chibi-profile-hub/
 ├── data.json           # Structured dataset mapping all 50 chibi portraits and metadata
 ├── asset/              # High-resolution PNG/JPG chibi portrait assets (CHIBI-01 to CHIBI-50)
 └── README.md           # Project documentation
+
+## Recent Updates
+
+### Layout & UI Refinement (December 3, 2026)
+- **Repositioned Search & Tag Filters:** Moved the search bar and quick aesthetic filter chips below the **Top Featured** spotlight cards so search results and filtered portraits update immediately beneath the controls.
+- **Pinned Featured Spotlight:** Kept the `#1`, `#2`, and `#3` ranked portrait cards anchored at the top of the page for instant visual hierarchy.
+- **Footer Polish:** Updated the site footer credit to reflect the Crimson & Cream palette and creator attribution.
