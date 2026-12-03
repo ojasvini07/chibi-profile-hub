@@ -133,15 +133,19 @@ input {
   padding: 32px 24px 64px;
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: 36px;
 }
 
-/* Search & Filter Chips */
+/* Search & Filter Chips (Positioned Between Featured & Gallery) */
 .search-section {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
+  padding: 20px;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-lg);
 }
 
 .search-bar-box {
